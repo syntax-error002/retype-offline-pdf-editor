@@ -1,0 +1,490 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T17:28:28+00:00",
+  "title": "Design System: Retype",
+  "extensions": {
+    "colorMeta": {
+      "pen-ink": {
+        "role": "primary",
+        "displayName": "Blue-Black Pen Ink",
+        "tonalRamp": [
+          "#040920",
+          "#162248",
+          "#2c3e74",
+          "#445ca4",
+          "#647ec9",
+          "#8ba3e2",
+          "#b5c8f9",
+          "#e0eeff"
+        ],
+        "canonical": "oklch(34.1% 0.130 267.9)",
+        "darkValue": "#AFC0FF"
+      },
+      "pen-ink-deep": {
+        "role": "primary",
+        "displayName": "Ink Deep",
+        "tonalRamp": [
+          "#040920",
+          "#162248",
+          "#2c3e74",
+          "#445ca4",
+          "#647ec9",
+          "#8ba3e2",
+          "#b5c8f9",
+          "#e0eeff"
+        ]
+      },
+      "pen-ink-wash": {
+        "role": "primary",
+        "displayName": "Ink Wash",
+        "tonalRamp": [
+          "#0a0b0f",
+          "#23252b",
+          "#3f424a",
+          "#5d616c",
+          "#7e828e",
+          "#a1a5af",
+          "#c6c9d1",
+          "#eceef4"
+        ],
+        "canonical": "oklch(92.9% 0.021 271.2)"
+      },
+      "margin-red": {
+        "role": "secondary",
+        "displayName": "Margin Red",
+        "tonalRamp": [
+          "#220000",
+          "#4e0005",
+          "#7d0c15",
+          "#b02027",
+          "#d94a48",
+          "#f27d77",
+          "#ffada5",
+          "#ffdcd6"
+        ],
+        "canonical": "oklch(54.1% 0.196 24.8)",
+        "darkValue": "#E0585E"
+      },
+      "examiner-green": {
+        "role": "tertiary",
+        "displayName": "Examiner's Green",
+        "tonalRamp": [
+          "#001004",
+          "#002e18",
+          "#0e4f2f",
+          "#207248",
+          "#479568",
+          "#79b58f",
+          "#a8d6b8",
+          "#d8f8e3"
+        ],
+        "canonical": "oklch(51.4% 0.114 156.3)",
+        "darkValue": "#7FD3A2"
+      },
+      "pencil-amber": {
+        "role": "tertiary",
+        "displayName": "Pencil Amber",
+        "tonalRamp": [
+          "#190600",
+          "#3c1b00",
+          "#633500",
+          "#8e5000",
+          "#b27223",
+          "#cf9961",
+          "#ebc096",
+          "#ffe9cb"
+        ],
+        "canonical": "oklch(60.9% 0.132 66.3)",
+        "darkValue": "#E9B35C"
+      },
+      "booklet-rule": {
+        "role": "neutral",
+        "displayName": "Booklet Rule",
+        "tonalRamp": [
+          "#080b10",
+          "#20252e",
+          "#3b424e",
+          "#586272",
+          "#788394",
+          "#9da6b4",
+          "#c2cad5",
+          "#eaeff7"
+        ],
+        "canonical": "oklch(87.2% 0.031 258.9)",
+        "darkValue": "#2C3440"
+      },
+      "booklet-white": {
+        "role": "neutral",
+        "displayName": "Booklet White",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252524",
+          "#424241",
+          "#616160",
+          "#828381",
+          "#a4a5a4",
+          "#c9c9c8",
+          "#eeeeee"
+        ],
+        "canonical": "oklch(97.8% 0.003 128.5)",
+        "darkValue": "#101318"
+      },
+      "sheet-white": {
+        "role": "neutral",
+        "displayName": "Sheet White",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ],
+        "canonical": "oklch(100% 0 0)",
+        "darkValue": "#0B0D11"
+      },
+      "desk-grey": {
+        "role": "neutral",
+        "displayName": "Desk Grey",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#242527",
+          "#404245",
+          "#5e6265",
+          "#7f8386",
+          "#a3a5a8",
+          "#c7c9cb",
+          "#edeff0"
+        ],
+        "canonical": "oklch(90.5% 0.007 247.9)",
+        "darkValue": "#0B0D11"
+      },
+      "print-black": {
+        "role": "neutral",
+        "displayName": "Print Black",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232528",
+          "#404246",
+          "#5e6167",
+          "#7f8288",
+          "#a2a5aa",
+          "#c7c9cd",
+          "#edeef1"
+        ],
+        "canonical": "oklch(20.8% 0.011 260.7)",
+        "darkValue": "#E6E9EE"
+      },
+      "print-grey": {
+        "role": "neutral",
+        "displayName": "Print Grey",
+        "tonalRamp": [
+          "#090b0e",
+          "#22252b",
+          "#3d424a",
+          "#5b626c",
+          "#7c838d",
+          "#a0a5ae",
+          "#c5c9d1",
+          "#ebeff4"
+        ],
+        "canonical": "oklch(46.9% 0.020 259.4)",
+        "darkValue": "#A9B1BD"
+      },
+      "field-outline": {
+        "role": "neutral",
+        "displayName": "Field Outline",
+        "tonalRamp": [
+          "#090b0e",
+          "#22252a",
+          "#3d424a",
+          "#5b626b",
+          "#7c838d",
+          "#a0a5ae",
+          "#c5c9d0",
+          "#ebeff3"
+        ],
+        "canonical": "oklch(79.3% 0.019 258.4)"
+      },
+      "fill-tint": {
+        "role": "neutral",
+        "displayName": "Fill Tint",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252524",
+          "#424241",
+          "#616160",
+          "#828381",
+          "#a4a5a4",
+          "#c9c9c8",
+          "#eeeeee"
+        ]
+      },
+      "control-tint": {
+        "role": "neutral",
+        "displayName": "Control Tint",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#242527",
+          "#404245",
+          "#5e6265",
+          "#7f8386",
+          "#a3a5a8",
+          "#c7c9cb",
+          "#edeff0"
+        ]
+      },
+      "hint-slate": {
+        "role": "neutral",
+        "displayName": "Hint Slate",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232528",
+          "#404246",
+          "#5e6167",
+          "#7f8288",
+          "#a2a5aa",
+          "#c7c9cd",
+          "#edeef1"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The Retype masthead in pen ink; one per screen at most."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Contents head and list section heads."
+      },
+      "headline-medium": {
+        "displayName": "Headline Medium",
+        "purpose": "Sheet titles (Settings) and full-screen states."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Document names in contents rows; editor top-bar title."
+      },
+      "title-small": {
+        "displayName": "Title Small",
+        "purpose": "Verdict headings and panel headers."
+      },
+      "body-large": {
+        "displayName": "Body Large",
+        "purpose": "The retype field: the student's text at writing size."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Explanatory copy."
+      },
+      "body-small": {
+        "displayName": "Body Small",
+        "purpose": "Row metadata and supporting lines, tabular figures."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Button and field-box labels."
+      },
+      "label-medium": {
+        "displayName": "Label Medium",
+        "purpose": "Counts: contents tally, red change count, dock mode labels; tabular."
+      },
+      "label-small": {
+        "displayName": "Label Small",
+        "purpose": "Printed page tags (p.3) and compact chip labels."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sheet-on-paper",
+        "value": "elevation 1dp, ambient/spot #1B2433 (dark: #000), shape 2dp",
+        "purpose": "Library page thumbnails."
+      },
+      {
+        "name": "examiner-slip",
+        "value": "elevation 3dp + 1dp border #C9D6EA, top corners 10dp",
+        "purpose": "The docked edit panel; the one ply above the page."
+      },
+      {
+        "name": "page-on-desk",
+        "value": "elevation 14dp, ambient/spot #1B2433 (dark: #000), shape 3dp",
+        "purpose": "The PDF page on the editor's desk grey."
+      }
+    ],
+    "motion": [
+      {
+        "name": "spatial",
+        "value": "spring(dampingRatio=1.0, stiffness=700)",
+        "purpose": "Sheets, FAB morphs, selections, busy-button width."
+      },
+      {
+        "name": "snappy",
+        "value": "spring(dampingRatio=1.0, stiffness=900)",
+        "purpose": "Toolbar indicator, chips."
+      },
+      {
+        "name": "gentle",
+        "value": "spring(dampingRatio=1.0, stiffness=420)",
+        "purpose": "Large surfaces, page transitions."
+      },
+      {
+        "name": "fade",
+        "value": "tween(180ms, cubic-bezier(0.2, 0, 0, 1))",
+        "purpose": "Opacity and colour only; dock tint and underline use 150ms."
+      },
+      {
+        "name": "emphasized-decelerate",
+        "value": "cubic-bezier(0.05, 0.7, 0.1, 1)",
+        "purpose": "The self-drawing saved check (140ms ring, 420ms stroke)."
+      },
+      {
+        "name": "emphasized-accelerate",
+        "value": "cubic-bezier(0.3, 0, 0.8, 0.15)",
+        "purpose": "Exits."
+      },
+      {
+        "name": "shared-page",
+        "value": "spring(dampingRatio=0.86, stiffness=300)",
+        "purpose": "Thumbnail-to-page shared element bounds."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "panel-max",
+        "value": "640dp"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Pen-ink Apply/primary action, 52dp tall, 6dp corners.",
+      "html": "<button class=\"ds-btn-primary\">Apply</button>",
+      "css": ".ds-btn-primary{background:#1C2F7A;color:#fff;font:500 14px/20px Roboto, sans-serif;letter-spacing:.1px;height:52px;min-width:132px;padding:0 24px;border:none;border-radius:6px;cursor:pointer;transition:background .18s cubic-bezier(.2,0,0,1)}.ds-btn-primary:hover{background:#111E57}.ds-btn-primary:focus-visible{outline:2px solid #1C2F7A;outline-offset:2px}.ds-btn-primary:disabled{background:rgba(21,24,29,.12);color:rgba(21,24,29,.38)}"
+    },
+    {
+      "name": "Apply Anyway",
+      "kind": "button",
+      "refersTo": "button-apply-anyway",
+      "description": "Outlined red override, shown only when Strict blocks a format-breaking edit.",
+      "html": "<button class=\"ds-btn-anyway\">Apply anyway</button>",
+      "css": ".ds-btn-anyway{background:transparent;color:#C8262E;font:500 14px/20px Roboto, sans-serif;height:52px;padding:0 24px;border:1px solid #B4BCC8;border-radius:6px;cursor:pointer}.ds-btn-anyway:hover{background:rgba(200,38,46,.06)}.ds-btn-anyway:focus-visible{outline:2px solid #C8262E;outline-offset:2px}"
+    },
+    {
+      "name": "Open PDF FAB",
+      "kind": "button",
+      "refersTo": "fab-open-pdf",
+      "description": "The Library's single extended FAB.",
+      "html": "<button class=\"ds-fab\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M20 6h-8l-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 12H4V8h16v10z\"/></svg>Open PDF</button>",
+      "css": ".ds-fab{display:inline-flex;align-items:center;gap:12px;background:#1C2F7A;color:#fff;font:500 14px/20px Roboto, sans-serif;height:56px;padding:0 20px 0 16px;border:none;border-radius:6px;box-shadow:0 3px 6px rgba(27,36,51,.2);cursor:pointer}.ds-fab:hover{background:#111E57}.ds-fab:focus-visible{outline:2px solid #1C2F7A;outline-offset:2px}"
+    },
+    {
+      "name": "Field Box",
+      "kind": "card",
+      "refersTo": "field-box",
+      "description": "Printed box on the masthead: Scan, Combine, Images.",
+      "html": "<button class=\"ds-fieldbox\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"#1C2F7A\"><path d=\"M7 3H4v3H2V1h5v2zm15 3V1h-5v2h3v3h2zM7 21H4v-3H2v5h5v-2zm13-3v3h-3v2h5v-5h-2zM17 6H7v12h10V6zm-2 10H9v-2h6v2zm0-4H9v-2h6v2zm0-4H9V8h6v2z\"/></svg><span>Scan</span></button>",
+      "css": ".ds-fieldbox{display:flex;flex-direction:column;align-items:flex-start;gap:10px;width:110px;padding:12px;background:transparent;color:#15181D;font:500 14px/20px Roboto, sans-serif;border:1px solid #B4BCC8;border-radius:4px;cursor:pointer}.ds-fieldbox:hover{background:rgba(28,47,122,.04)}.ds-fieldbox:focus-visible{outline:2px solid #1C2F7A;outline-offset:2px}"
+    },
+    {
+      "name": "Contents Row",
+      "kind": "custom",
+      "refersTo": "contents-row",
+      "description": "Ruled Library row: thumbnail in the 76dp gutter, red margin rule, title, tabular facts, red change count.",
+      "html": "<div class=\"ds-row\"><div class=\"ds-row-gutter\"><div class=\"ds-row-sheet\"></div></div><div class=\"ds-row-text\"><div class=\"ds-row-title\">Physics Lab Report 3</div><div class=\"ds-row-meta\">6 pages · 812 KB · 25 min ago</div></div><div class=\"ds-row-edits\">4 edits</div></div>",
+      "css": ".ds-row{display:flex;align-items:center;min-height:72px;padding:12px 16px 12px 0;background:#F7F8F6;border-bottom:1px solid #C9D6EA;font-family:Roboto, sans-serif;cursor:pointer}.ds-row:hover{background:rgba(28,47,122,.04)}.ds-row:focus-visible{outline:2px solid #1C2F7A;outline-offset:-2px}.ds-row-gutter{width:76px;align-self:stretch;display:flex;align-items:center;justify-content:center;border-right:1px solid #C8262E;margin:-12px 0}.ds-row-sheet{width:42px;aspect-ratio:.7071;background:#fff;border:1px solid #C9D6EA;border-radius:2px;box-shadow:0 1px 1px rgba(27,36,51,.18)}.ds-row-text{flex:1;padding-left:16px}.ds-row-title{font:500 16px/22px Roboto, sans-serif;color:#15181D;letter-spacing:.1px}.ds-row-meta{font:400 12px/16px Roboto, sans-serif;color:#545B66;letter-spacing:.3px;font-variant-numeric:tabular-nums;margin-top:2px}.ds-row-edits{font:500 12px/16px Roboto, sans-serif;letter-spacing:.4px;color:#C8262E;font-variant-numeric:tabular-nums;margin-left:12px}"
+    },
+    {
+      "name": "Fill-in Line",
+      "kind": "input",
+      "refersTo": "fill-in-line",
+      "description": "The retype field: tinted answer line with an underline that turns ink on focus.",
+      "html": "<input class=\"ds-fillin\" value=\"Time period of oscillation T = 1.42 s\">",
+      "css": ".ds-fillin{width:320px;background:#F1F3F3;color:#15181D;font:400 16px/24px Roboto, sans-serif;letter-spacing:.15px;padding:16px;border:none;border-bottom:1px solid #B4BCC8;border-radius:6px 6px 0 0;outline:none;transition:border-color .15s cubic-bezier(.2,0,0,1)}.ds-fillin:hover{border-bottom-color:#545B66}.ds-fillin:focus-visible,.ds-fillin:focus{border-bottom:2px solid #1C2F7A}"
+    },
+    {
+      "name": "Edit Dock",
+      "kind": "nav",
+      "refersTo": "edit-dock",
+      "description": "Docked editor footer: four modes, the current one underlined in ink, and Save.",
+      "html": "<nav class=\"ds-dock\"><button class=\"ds-dock-tab ds-on\">Text</button><button class=\"ds-dock-tab\">Images</button><button class=\"ds-dock-tab\">Add</button><button class=\"ds-dock-tab\">Markup</button><button class=\"ds-dock-save\">Save</button></nav>",
+      "css": ".ds-dock{display:flex;align-items:center;height:64px;padding:0 12px 0 4px;background:#fff;border-top:1px solid #C9D6EA;width:380px}.ds-dock-tab{flex:1;height:100%;background:none;border:none;color:#545B66;font:500 12px/16px Roboto, sans-serif;letter-spacing:.4px;position:relative;cursor:pointer;transition:color .15s}.ds-dock-tab:hover{color:#15181D}.ds-dock-tab:focus-visible{outline:2px solid #1C2F7A;outline-offset:-4px}.ds-dock-tab.ds-on{color:#1C2F7A}.ds-dock-tab.ds-on::after{content:'';position:absolute;left:50%;bottom:12px;width:24px;height:2px;margin-left:-12px;background:#1C2F7A}.ds-dock-save{margin-left:8px;height:44px;padding:0 16px;background:#1C2F7A;color:#fff;border:none;border-radius:6px;font:500 14px/20px Roboto, sans-serif;cursor:pointer}.ds-dock-save:hover{background:#111E57}"
+    },
+    {
+      "name": "Examiner's Verdict: Matches",
+      "kind": "custom",
+      "refersTo": "edit-panel",
+      "description": "Drawn green tick beside 'Matches the original'.",
+      "html": "<div class=\"ds-verdict\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\"><path d=\"M2.4 11 L8 16.4 L18 3.6\" fill=\"none\" stroke=\"#1B7A4B\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg><div><div class=\"ds-verdict-h\">Matches the original</div><div class=\"ds-verdict-s\">Same embedded font, size and spacing</div></div></div>",
+      "css": ".ds-verdict{display:flex;align-items:center;gap:10px;font-family:Roboto, sans-serif}.ds-verdict-h{font:500 14px/20px Roboto, sans-serif;color:#1B7A4B;letter-spacing:.1px}.ds-verdict-s{font:400 12px/16px Roboto, sans-serif;color:#545B66;letter-spacing:.3px}"
+    },
+    {
+      "name": "Examiner's Verdict: Margin Note",
+      "kind": "custom",
+      "refersTo": "edit-panel",
+      "description": "1dp red margin rule with blocking notes written beside it.",
+      "html": "<div class=\"ds-note\"><div class=\"ds-note-h\">Would break the format</div><div class=\"ds-note-i\"><span>&#x2715;</span>Font changes: Times New Roman to Noto Serif</div><div class=\"ds-note-i\"><span>&#x2715;</span>Justified line now overshoots the right edge</div></div>",
+      "css": ".ds-note{border-left:1px solid #C8262E;padding-left:12px;display:flex;flex-direction:column;gap:4px;font-family:Roboto, sans-serif}.ds-note-h{font:500 14px/20px Roboto, sans-serif;color:#C8262E}.ds-note-i{font:400 12px/16px Roboto, sans-serif;color:#15181D;display:flex;gap:8px}.ds-note-i span{color:#C8262E;font-size:12px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Answer Booklet",
+    "overview": "Retype is the exam answer booklet a student already trusts: cool ruled paper, a red margin rule down the left, printed field boxes, and an examiner's mark that says whether the work matches. Every screen is a page of that booklet. The Library is its contents page, the editor is a sheet laid on a grey desk, and the edit panel is the examiner's slip that slides up over the sheet's lower edge.\n\nThe system is flat, hairline and functional. Rules are 1dp lines that separate rows or mark a gutter; they are never fills, textures or backgrounds. Colour is pen colour: blue-black ink is the only action colour, margin red marks the margin, errors and anything changed, and the examiner's green appears only on a verdict that the edit matches the original. Type is Roboto for everything read and operated, with a condensed printed cut for the booklet's printed headings. Numbers are tabular so page counts and sizes line up down the ruled rows.\n\nMotion is physical and quiet. Spatial changes are critically damped springs, fades are short emphasized tweens, and press feedback is the ripple alone: paper does not squash.",
+    "keyCharacteristics": [
+      "Cool booklet white (#F7F8F6), not cream; sheets are pure white on a grey desk.",
+      "Blue-black pen ink is the single action colour.",
+      "A 1dp red margin rule at 76dp runs the full height of the Library's contents.",
+      "1dp pale-blue rules close every row.",
+      "Corners nearly square: 2dp sheets, 4dp printed boxes, 6dp controls, 10dp only on the panel's top edge.",
+      "Verdicts are drawn marks (a stroked tick, a margin note), never emoji or badges."
+    ],
+    "rules": [
+      {
+        "name": "The One Ink Rule",
+        "body": "Pen ink is the only colour that means \"you can act here\". Nothing else is filled with a chromatic colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The Margin Red Rule",
+        "body": "Red is reserved for the margin rule, for errors and for changed state. A changed document carries its red change count until it is reopened.",
+        "section": "colors"
+      },
+      {
+        "name": "The Examiner's Tick Rule",
+        "body": "Green appears only when the verdict is \"matches\". It is never decoration and never a generic success colour for chrome.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Facts Rule",
+        "body": "Every figure that sits in a column (pages, sizes, counts, page tags) uses tabular numerals so the ruled rows line up.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Ply Rule",
+        "body": "Elevation has one rank above the paper. A sheet sits on the paper; nothing floats on top of something that already floats.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep pen ink (#1C2F7A) as the only filled action colour.",
+      "**Do** draw rules at 1dp, as row separators and the 76dp margin gutter only.",
+      "**Do** mark changed state in margin red with a tabular count (\"4 edits\") and keep it until the document is reopened.",
+      "**Do** draw verdict marks as strokes on a canvas: a tick for a match, a margin rule for a note.",
+      "**Do** use critically damped springs (damping 1.0, stiffness 420-900) for anything spatial and 150-180ms emphasized tweens for fades.",
+      "**Do** keep corners at 2/4/6dp, softening to 10dp only on a panel's top edge."
+    ],
+    "donts": [
+      "**Don't** fill areas with rules, ruled-paper textures or margin red; rules stay hairline and functional. (The pen-colour swatches are document data, not chrome.)",
+      "**Don't** use green for anything but the \"matches\" verdict and the saved or on-device confirmation.",
+      "**Don't** stack elevation: nothing floats on a surface that already floats.",
+      "**Don't** squash or scale on press; the ripple is the press feedback.",
+      "**Don't** set an icon on its own coloured bubble or badge; icons sit directly on the paper or inside the control they operate.",
+      "**Don't** turn the search field into a pill; it is a fill-in line."
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A folded page with a text caret: "retype anything" -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,30h22l12,12v34a4,4 0,0 1,-4 4H38a4,4 0,0 1,-4 -4V34a4,4 0,0 1,4 -4z" />
+    <path
+        android:fillColor="#C9D1FF"
+        android:pathData="M60,30l12,12h-8a4,4 0,0 1,-4 -4z" />
+    <path
+        android:fillColor="#2E4BFF"
+        android:pathData="M41,50h18v3H41zM41,57h24v3H41zM41,64h14v3H41z" />
+    <path
+        android:fillColor="#2E4BFF"
+        android:pathData="M58,61h3v12h-3z" />
+</vector>

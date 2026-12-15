@@ -1,0 +1,16 @@
+<resources>
+    <color name="splash_bg">#F6F4EF</color>
+    <color name="brand_ink">#2E4BFF</color>
+
+    <style name="Theme.Retype" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/splash_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Theme.Retype.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.Retype</item>
+    </style>
+</resources>

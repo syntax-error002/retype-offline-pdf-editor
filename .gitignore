@@ -1,0 +1,17 @@
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+
+# not part of Retype
+dynamic_pill_release/
+startUp-datingFordevelopers/
+# build artefacts and logs
+*.apk
+*.aab
+baseline_build.log
+.DS_Store
